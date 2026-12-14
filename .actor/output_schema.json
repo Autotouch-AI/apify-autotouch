@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Autotouch Sync Output",
+  "description": "Per-record sync results stored in the default dataset and aggregate run counts stored in the SUMMARY Key-Value Store record.",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Per-record sync results",
+      "description": "Dataset items with status (created, updated, skipped, error), Autotouch record id, input summary, and error details.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Aggregate counts (processed, created, updated, skipped, errors) saved as SUMMARY in the default Key-Value Store.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}

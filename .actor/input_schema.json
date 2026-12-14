@@ -1,0 +1,77 @@
+{
+  "title": "Autotouch AI — Leads & Companies Importer Input",
+  "description": "Import leads or companies from an Apify Dataset or an inline JSON array into your Autotouch workspace.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "apiKey": {
+      "title": "Autotouch API Key",
+      "type": "string",
+      "description": "Your Autotouch Developer API Key (Settings → Developer API Keys). Required when dryRun is false; optional when dryRun is true. Docs: https://www.autotouch.ai/docs/api/quickstart",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "recordType": {
+      "title": "Record Type",
+      "type": "string",
+      "description": "Choose whether to import records as Autotouch leads or companies.",
+      "editor": "select",
+      "default": "leads",
+      "enum": ["leads", "companies"],
+      "enumTitles": ["Leads", "Companies"]
+    },
+    "mode": {
+      "title": "Sync Mode",
+      "type": "string",
+      "description": "Upsert matches existing leads by email or companies by domain and updates them; create_only always creates new records.",
+      "editor": "select",
+      "default": "upsert",
+      "enum": ["upsert", "create_only"],
+      "enumTitles": ["Upsert (update if found, create if new)", "Create only"]
+    },
+    "datasetId": {
+      "title": "Apify Dataset ID",
+      "type": "string",
+      "description": "Optional ID of an Apify Dataset produced by another Actor (for example, LinkedIn, Apollo, Google Maps, or website scrapers). When provided, items are read from this dataset instead of the inline records array.",
+      "editor": "textfield"
+    },
+    "records": {
+      "title": "Inline Records (JSON Array)",
+      "type": "array",
+      "description": "Inline JSON array of lead or company objects to sync. Useful for quick tests, webhooks, and Apify Integrations when not reading from a Dataset.",
+      "editor": "json",
+      "prefill": [
+        {
+          "firstName": "Alex",
+          "lastName": "Rivera",
+          "workEmail": "alex.rivera@example.com",
+          "jobTitle": "VP of Sales",
+          "companyName": "Acme Corp",
+          "companyDomain": "acme.com",
+          "linkedinUrl": "https://www.linkedin.com/in/alexrivera",
+          "city": "New York",
+          "country": "United States"
+        }
+      ]
+    },
+    "fieldMapping": {
+      "title": "Custom Field Mapping",
+      "type": "object",
+      "description": "Optional JSON object mapping Autotouch field names to source column names (or source column names to Autotouch field names). Supports dot notation such as {\"email\": \"contact.workEmail\", \"company_domain\": \"company.website\"}. Common Apify scraper columns are mapped automatically.",
+      "editor": "json"
+    },
+    "maxItems": {
+      "title": "Max Items",
+      "type": "integer",
+      "description": "Optional maximum number of records to process in a single run. Leave empty to process all items.",
+      "minimum": 1,
+      "editor": "number"
+    },
+    "dryRun": {
+      "title": "Dry Run (Validate & Map Only)",
+      "type": "boolean",
+      "description": "When enabled, maps and validates every record without calling the Autotouch API or writing any data.",
+      "default": false
+    }
+  }
+}

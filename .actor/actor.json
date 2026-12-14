@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "name": "autotouch-leads-sync",
+  "title": "Autotouch AI — Leads & Companies Importer",
+  "description": "Sync scraped leads and companies from any Apify Actor dataset or JSON array into Autotouch AI with automatic field mapping and upsert deduplication.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "readme": "../README.md"
+}

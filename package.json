@@ -1,0 +1,32 @@
+{
+  "name": "apify-autotouch",
+  "version": "0.1.0",
+  "description": "Official Apify Actor for Autotouch AI — sync scraped leads and companies directly into Autotouch.",
+  "type": "module",
+  "main": "src/main.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  },
+  "keywords": [
+    "apify",
+    "apify-actor",
+    "autotouch",
+    "lead-generation",
+    "sales-engagement",
+    "outbound"
+  ],
+  "author": "Autotouch AI",
+  "license": "MIT",
+  "homepage": "https://www.autotouch.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Autotouch-AI/apify-autotouch.git"
+  }
+}
