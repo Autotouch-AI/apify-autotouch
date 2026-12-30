@@ -2,7 +2,7 @@
 
 Import scraped leads and companies from any Apify Actor directly into **[Autotouch AI](https://www.autotouch.ai)**.
 
-[Autotouch](https://www.autotouch.ai) is the AI-first sales engagement platform for growing sales teams. AI agents research accounts, find verified emails and mobiles, build sequences and queue parallel-dialer calls. Reps approve every email and message before it goes out, and have the conversations.
+[Autotouch](https://www.autotouch.ai) is the AI-first sales engagement platform that brings all the right outbound context into one place for growing sales teams. Account research, buying signals, verified emails and mobiles, multichannel sequences, a parallel dialer, and CRM history live together so AI agents and reps work from the full picture, whether you automate outreach or have reps review and approve drafts.
 
 ## What this Actor does
 
